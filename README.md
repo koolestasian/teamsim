@@ -18,8 +18,6 @@ mind, makes mistakes and comes back a week later, or a group who post, decide, m
 other privately and paste things they shouldn't. Most people building software, students
 especially, don't have those people to test with.
 
-Write-up with recorded replies: [Who can see the budget?](https://khanhpham.dev/teamsim.html) by [Khanh (Kevin) Pham](https://khanhpham.dev/).
-
 teamsim gives you them. You choose who uses your product (how many synthetic users, and each
 one's role, habits and traits), teamsim plays them in a local sandbox, plants facts it knows
 (a decision, a reversal, a private message, a pasted password, an absence) and scores your
